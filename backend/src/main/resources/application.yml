@@ -1,0 +1,21 @@
+spring:
+  application:
+    name: banking-api
+  datasource:
+    url: jdbc:h2:mem:banking;DB_CLOSE_DELAY=-1
+    username: sa
+    password:
+  jpa:
+    hibernate:
+      ddl-auto: create-drop
+    open-in-view: false
+
+springdoc:
+  swagger-ui:
+    path: /swagger-ui.html
+  api-docs:
+    path: /v3/api-docs
+
+app:
+  cors:
+    allowed-origins: http://localhost:4200
